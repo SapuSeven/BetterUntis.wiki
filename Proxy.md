@@ -10,7 +10,7 @@ Note by Perflyst:
 
 ## Setup your own server
 
-_Note: This was copied from Perflyst and not tested. Please open an issue if you encounter any problems._
+_Note: This section was copied from Perflyst and not tested. Please open an issue if you encounter any problems._
 
 Using **nginx**, you can copy the following configuration file.
 
