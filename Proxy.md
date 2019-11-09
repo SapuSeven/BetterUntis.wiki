@@ -3,11 +3,14 @@ A proxy server allows you to increase privacy by preventing your IP address or u
 ## Existing servers
 
 You can use the server provided by [Perflyst](https://github.com/Perflyst) if you don't want to setup your own server:
-`mobile.openuntis.perflyst.de`
+`betteruntis.perflyst.de`
 
 Note by Perflyst:
-> I have full control over the connection and therefore I could inject malicious code, read your password or analyze the data you transmit. I do not process nor look into any of your data which is transmitted. Access logs are disabled! Only error logs are enabled, no user or password is ever logged, in order to debug issues which may occur. They are deleted at least after 7 days.
-
+> I have full control over the connection and therefore I could inject
+malicious code, read your password or analyze the data you transmit. I
+do not process nor look into any of your data which is transmitted. All
+logs are disabled by default, they can be enabled for debugging
+purposes. If so, they are deleted at least after 24 hours.
 ## Setup your own server
 
 _Note: This section was copied from Perflyst and not tested. Please open an issue if you encounter any problems._
