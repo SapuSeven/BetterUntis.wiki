@@ -1,5 +1,3 @@
-# Untis Mobile API Reference
-
 > __*NOTE: This reference is still WIP*__
 
 ## Methods
