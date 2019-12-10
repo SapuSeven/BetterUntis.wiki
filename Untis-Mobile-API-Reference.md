@@ -18,7 +18,7 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| id | Int | The element ID of which to get the exams (usually a student or teacher) |
+| id | Int | The id of the target element (usually a student or teacher) |
 | type | String | The type of the target element (usually STUDENT or TEACHER) |
 | startDate | [UntisDate](#untisdate) | The start date of the desired exam range |
 | endDate | [UntisDate](#untisdate) | The end date of the desired exam range |
@@ -33,7 +33,7 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| id | Int | The element ID of which to get the homework (usually a student) |
+| id | Int | The id of the target element (usually a student) |
 | type | String | The type of the target element (usually STUDENT) |
 | startDate | [UntisDate](#untisdate) | The start date of the desired homework range |
 | endDate | [UntisDate](#untisdate) | The end date of the desired homework range |
@@ -48,8 +48,8 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| klasseId | Int |  |
-| startDate | [UntisDate](#untisdate) |  |
+| klasseId | Int | The target class ID |
+| startDate | [UntisDate](#untisdate) | Start date for the office hours |
 | auth | [UntisAuth](#untisauth) | Authentication |
 
 #### Response
@@ -61,10 +61,10 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| startDate | [UntisDate](#untisdate) |  |
-| endDate | [UntisDate](#untisdate) |  |
-| includeExcused | Boolean |  |
-| includeUnExcused | Boolean |  |
+| startDate | [UntisDate](#untisdate) | The start date of the desired absence range |
+| endDate | [UntisDate](#untisdate) | The end date of the desired absence range |
+| includeExcused | Boolean | Include excused absences |
+| includeUnExcused | Boolean | Include unexcused absences |
 | auth | [UntisAuth](#untisauth) | Authentication |
 
 #### Response
@@ -76,10 +76,10 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| id | Int |  |
-| type | String |  |
-| startDate | [UntisDate](#untisdate) |  |
-| endDate | [UntisDate](#untisdate) |  |
+| id | Int | The id of the target element |
+| type | String | The type of the target element |
+| startDate | [UntisDate](#untisdate) | The start date of the desired timetable range |
+| endDate | [UntisDate](#untisdate) | The end date of the desired timetable range |
 | masterDataTimestamp | Long |  |
 | timetableTimestamp | Long |  |
 | timetableTimestamps | List&lt;Long&gt; |  |
@@ -105,21 +105,21 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| search | String |  |
-| schoolid | Int |  |
-| schoolname | String |  |
+| search | String | A search string |
+| schoolid | Int | _(unknown usage)_ |
+| schoolname | String | _(unknown usage)_ |
 
 #### Response
 | Name | Type | Description |
 |---|---|---|
-| result | [SchoolSearchResult](#schoolsearchresult) |  |
+| result | [SchoolSearchResult](#schoolsearchresult) | Contains the search results |
 
 ## Data Types
 
 ### AbsenceResult
 | Name | Type | Description |
 |---|---|---|
-| absences | List&lt;[UntisAbsence](#untisabsence)&gt; |  |
+| absences | List&lt;[UntisAbsence](#untisabsence)&gt; | A list of all matching absences |
 
 ### ExamResult
 | Name | Type | Description |
@@ -193,6 +193,7 @@
 | Name | Type | Description |
 |---|---|---|
 
+
 ### UntisExam
 | Name | Type | Description |
 |---|---|---|
@@ -231,7 +232,7 @@
 ### UntisMasterData
 | Name | Type | Description |
 |---|---|---|
-| timeStamp | Long = 0 |  |
+| timeStamp | Long |  |
 | absenceReasons | List&lt;AbsenceReason&gt; |  |
 | departments | List&lt;Department&gt; |  |
 | duties | List&lt;Duty&gt; |  |
