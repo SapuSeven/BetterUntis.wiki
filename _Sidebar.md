@@ -5,5 +5,5 @@
 ***
 
 - Untis Mobile API
-  - API Reference
-  - Calculating the Authentication token
+  - [Reference](Untis-Mobile-API-Reference)
+  - [Calculating the Authentication token](Untis-Mobile-API-Authentication)
