@@ -1,5 +1,10 @@
 > __*NOTE: This reference is still WIP*__
 
+__*All data provided in this reference is the result of analyzing network traffic of the original app.
+There is no guarantee about the accuracy of this information.*__
+
+_Field names marked with `?` are optional._
+
 ## Methods
 
 ### getAppSharedSecret
@@ -18,7 +23,7 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| id | Int | The id of the target element (usually a student or teacher) |
+| id | Int | The ID of the target element (usually a student or teacher) |
 | type | String | The type of the target element (usually STUDENT or TEACHER) |
 | startDate | [UntisDate](#untisdate) | The start date of the desired exam range |
 | endDate | [UntisDate](#untisdate) | The end date of the desired exam range |
@@ -33,7 +38,7 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| id | Int | The id of the target element (usually a student) |
+| id | Int | The ID of the target element (usually a student) |
 | type | String | The type of the target element (usually STUDENT) |
 | startDate | [UntisDate](#untisdate) | The start date of the desired homework range |
 | endDate | [UntisDate](#untisdate) | The end date of the desired homework range |
@@ -76,13 +81,13 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| id | Int | The id of the target element |
+| id | Int | The ID of the target element |
 | type | String | The type of the target element |
 | startDate | [UntisDate](#untisdate) | The start date of the desired timetable range |
 | endDate | [UntisDate](#untisdate) | The end date of the desired timetable range |
-| masterDataTimestamp | Long |  |
-| timetableTimestamp | Long |  |
-| timetableTimestamps | List&lt;Long&gt; |  |
+| masterDataTimestamp | Long | _(unknown usage)_ |
+| timetableTimestamp | Long | _(unknown usage)_ |
+| timetableTimestamps | List&lt;Long&gt; | _(unknown usage)_ |
 | auth | [UntisAuth](#untisauth) | Authentication |
 
 #### Response
@@ -105,9 +110,11 @@
 #### Parameters
 | Name | Type | Description |
 |---|---|---|
-| search | String | A search string |
-| schoolid | Int | _(unknown usage)_ |
-| schoolname | String | _(unknown usage)_ |
+| search | String | Search by school ID, name or address |
+| schoolid | Int | Search by school ID |
+| schoolname | String | Search by school name |
+
+All elements are optional.
 
 #### Response
 | Name | Type | Description |
@@ -132,45 +139,37 @@
 | Name | Type | Description |
 |---|---|---|
 | homeWorks | List&lt;[UntisHomework](#untishomework)&gt; | A list of all homework for the target element within the date range specified in the request |
-| lessonsById | Map&lt;String, [HomeworkLesson](#homeworklesson)&gt; | A map between [UntisHomework](#untishomework).lessonId and corresponding subject- klassen- and teacher-id |
-
-### HomeworkLesson
-| Name | Type | Description |
-|---|---|---|
-| id | Int |  |
-| subjectId | Int |  |
-| klassenIds | List&lt;Int&gt; |  |
-| teacherIds | List&lt;Int&gt; |  |
+| lessonsById | Map&lt;String, [UntisHomeworkLesson](#untishomeworklesson)&gt; | A map between [UntisHomework](#untishomework).lessonId and corresponding subject- klassen- and teacher-ID |
 
 ### OfficeHoursResult
 | Name | Type | Description |
 |---|---|---|
-| officeHours | List&lt;[UntisOfficeHour](#untisofficehour)&gt; |  |
+| officeHours | List&lt;[UntisOfficeHour](#untisofficehour)&gt; | A list of all office hours for the target class within the date range specified in the request |
 
 ### SchoolSearchResult
 | Name | Type | Description |
 |---|---|---|
 | size | Int |  |
-| schools | List&lt;[UntisSchoolInfo](#untisschoolinfo)&gt; |  |
+| schools | List&lt;[UntisSchoolInfo](#untisschoolinfo)&gt; | A list of all matching school results |
 
 ### TimetableResult
 | Name | Type | Description |
 |---|---|---|
-| timetable | [UntisTimetable](#untistimetable) |  |
-| masterData | [UntisMasterData](#untismasterdata) |  |
+| timetable | [UntisTimetable](#untistimetable) | The timetable for the date-time range specified in the request |
+| masterData | [UntisMasterData](#untismasterdata) | _(unknown usage)_ |
 
 ### UserDataResult
 | Name | Type | Description |
 |---|---|---|
-| masterData | UntisMasterData |  |
-| userData | UntisUserData |  |
-| settings | UntisSettings |  |
-| messengerSettings | UntisMessengerSettings? |  |
+| masterData | UntisMasterData | Master data of the authenticated user |
+| userData | UntisUserData | User data of the authenticated user |
+| settings | UntisSettings | Miscellaneous settings for the app _(not used in BetterUntis)_ |
+| messengerSettings | UntisMessengerSettings? | Settings for the Untis Messenger app |
 
 ### UntisAbsence
 | Name | Type | Description |
 |---|---|---|
-| id | Int |  |
+| id | Int | Absence element id |
 | studentId | Int |  |
 | klasseId | Int |  |
 | startDateTime | String |  |
@@ -221,6 +220,14 @@
 | remark | UnknownObject? |  |
 | completed | Boolean |  |
 | attachments | List&lt;UnknownObject&gt; |  |
+
+### UntisHomeworkLesson
+| Name | Type | Description |
+|---|---|---|
+| id | Int | The homework ID |
+| subjectId | Int | The subject the homework is from |
+| klassenIds | List&lt;Int&gt; | ID list of every related class |
+| teacherIds | List&lt;Int&gt; | ID list of every related teacher |
 
 ### UntisInvigilator
 | Name | Type | Description |
