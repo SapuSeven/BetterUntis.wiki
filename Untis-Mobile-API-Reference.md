@@ -1,9 +1,9 @@
-> __*NOTE: This reference is still WIP*__
+### This reference is still work-in-progress.
 
 __*All data provided in this reference is the result of analyzing network traffic of the original app.
 There is no guarantee about the accuracy of this information.*__
 
-_Field names marked with `?` are optional._
+_Field types marked with `?` are optional and can be `null`._
 
 ## Methods
 
