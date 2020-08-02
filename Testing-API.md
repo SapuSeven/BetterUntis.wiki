@@ -9,4 +9,6 @@ To use this Testing API, you just need to create a new profile within BetterUnti
 * [x] Skip school id resolution
 * [x] Skip app secret resolution
 
+[[images/testing-api-settings.png]]
+
 As of now, it does not matter which school id or user data you input.
