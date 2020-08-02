@@ -13,7 +13,7 @@ logs are disabled by default, they can be enabled for debugging
 purposes. If so, they are deleted at least after 24 hours.
 ## Setup your own server
 
-_Note: This section was copied from Perflyst and not tested. Please open an issue if you encounter any problems._
+_Note: This section was copied from Perflyst and is not tested. Please open an issue if you encounter any problems._
 
 Using **nginx**, you can copy the following configuration file.
 
