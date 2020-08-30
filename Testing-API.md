@@ -9,10 +9,23 @@ To use this Testing API, you just need to create a new profile within BetterUnti
 
 > <img src="/SapuSeven/BetterUntis/wiki/images/testing-api-settings.png" width="400">
 
-* [x] Untis API Path: [`https://sapuseven.com/app/BetterUntis/testing-api/API.php`](https://sapuseven.com/app/BetterUntis/testing-api/API.php)
+* Untis API Path: [`https://sapuseven.com/app/BetterUntis/testing-api/API.php`](https://sapuseven.com/app/BetterUntis/testing-api/API.php)
 * [x] Skip school id resolution
 * [x] Skip app secret resolution
 
 ***
 
 As of now, it does not matter which school id or user data you input.
+
+# Official Demo Accounts
+
+These accounts are provided by the Untis GmbH, so there is no control over them.
+
+## Teacher Demo Account
+
+* School name: `demomobile`
+* Username: `hero`
+* Key or Password: `EL4YJQXIPD3ZSG7U`
+* Untis API Path: [`https://demo.webuntis.com/WebUntis/jsonrpc_intern.do`](https://demo.webuntis.com/WebUntis/jsonrpc_intern.do)
+* [x] Skip school id resolution
+* [x] Skip app secret resolution
