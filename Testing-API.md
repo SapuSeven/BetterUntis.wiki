@@ -10,7 +10,7 @@ To use this Testing API, you just need to create a new profile within BetterUnti
 > <img src="/SapuSeven/BetterUntis/wiki/images/testing-api-settings.png" width="400">
 
 * Untis API Path: [`https://sapuseven.com/app/BetterUntis/testing-api/API.php`](https://sapuseven.com/app/BetterUntis/testing-api/API.php)
-* [x] Skip school id resolution
+* [x] <strike>Skip school id resolution</strike> _- Not required any more_
 * [x] Skip app secret resolution
 
 ***
@@ -20,6 +20,9 @@ As of now, it does not matter which school id or user data you input.
 # Official Demo Accounts
 
 These accounts are provided by the Untis GmbH, so there is no control over them.
+
+**Update: Untis seems to have disabled all demo account access.
+The accounts listed below will not work any more.**
 
 ## Teacher Demo Account
 
