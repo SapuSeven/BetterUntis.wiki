@@ -11,7 +11,7 @@ To use this Testing API, you just need to create a new profile within BetterUnti
 
 * Untis API Path: [`https://sapuseven.com/app/BetterUntis/testing-api/API.php`](https://sapuseven.com/app/BetterUntis/testing-api/API.php)
 * [x] <strike>Skip school id resolution</strike> _- Not required any more_
-* [x] Skip app secret resolution
+* [x] Skip app secret resolution _(optional for now)_
 
 ***
 
