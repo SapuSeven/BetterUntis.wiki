@@ -1,9 +1,20 @@
-### _**This Testing API is still work-in-progress.**_
+### _**The Testing API is still work-in-progress.**_
 
 To allow developing and testing the app without a valid account and to keep traffic to the real API low, I have created my own API.
 It emulates the Untis API but returns fake data without any real functionality (like user account management).
 
-***
+For the time being, I decided to keep the project closed-source. Rest assured that there's no data being stored or collected on my servers.
+
+To use the Testing API, you just need to create a new profile within BetterUntis with the following settings:
+
+* School name or ID: _any non-empty string_
+* Anonymous login: **enable**
+* Show advanced settings: **enable**
+* Untis API path: [`https://api.sapuseven.com/untis/testing`](https://api.sapuseven.com/untis/testing)
+
+<details>
+  <summary>Old version</summary>
+
 
 To use this Testing API, you just need to create a new profile within BetterUntis with the following advanced settings:
 
@@ -16,6 +27,7 @@ To use this Testing API, you just need to create a new profile within BetterUnti
 ***
 
 As of now, it does not matter which school id or user data you input.
+</details>
 
 # Official Demo Accounts
 
