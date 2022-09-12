@@ -1,4 +1,6 @@
-### _**The Testing API is still work-in-progress.**_
+### _**The Testing API is still work-in-progress. Not all features are supported yet.**_
+
+<img src="https://user-images.githubusercontent.com/9549504/189631164-b0f3a754-31de-41cf-967b-92bd84bad0cf.png" align="right" width="300" height="300" />
 
 To allow developing and testing the app without a valid account and to keep traffic to the real API low, I have created my own API.
 It emulates the Untis API but returns fake data without any real functionality (like user account management).
@@ -11,6 +13,8 @@ To use the Testing API, you just need to create a new profile within BetterUntis
 * Anonymous login: **enable**
 * Show advanced settings: **enable**
 * Untis API path: [`https://api.sapuseven.com/untis/testing`](https://api.sapuseven.com/untis/testing)
+
+Alternatively, just scan the QR code to the right.
 
 <details>
   <summary>Old version</summary>
@@ -36,6 +40,9 @@ These accounts are provided by the Untis GmbH, so there is no control over them.
 **Update: Untis seems to have disabled all demo account access.
 The accounts listed below will not work any more.**
 
+<details>
+  <summary>Accounts</summary>
+
 ## Teacher Demo Account
 
 * School name: `demomobile`
@@ -44,3 +51,5 @@ The accounts listed below will not work any more.**
 * Untis API Path: [`https://demo.webuntis.com/WebUntis/jsonrpc_intern.do`](https://demo.webuntis.com/WebUntis/jsonrpc_intern.do)
 * [x] Skip school id resolution
 * [x] Skip app secret resolution
+
+</details>
